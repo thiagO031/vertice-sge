@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Zera todas as margens do navegador que empurram o site */
+:root, html, body, #root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  max-width: 100vw !important;
+  box-sizing: border-box;
+  background-color: #f8fafc; /* Força o fundo claro de ponta a ponta */
+}
